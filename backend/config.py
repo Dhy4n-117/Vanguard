@@ -32,6 +32,7 @@ class Settings(BaseSettings):
     backend_host: str = "0.0.0.0"
     backend_port: int = 8000
     app_env: str = "development"
+    log_level: str = "INFO"
 
     # ── Frontend ───────────────────────────────
     frontend_url: str = "http://localhost:3000"
