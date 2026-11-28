@@ -66,6 +66,7 @@ class QueryResponse(BaseModel):
     subgraph: GraphData = Field(default_factory=GraphData)
     execution_time_ms: Optional[float] = None
     cached: bool = False
+    model: Optional[str] = None
 
 
 # ─── Semantic Search ──────────────────────────────────────
