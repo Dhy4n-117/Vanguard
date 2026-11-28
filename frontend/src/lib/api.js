@@ -88,8 +88,8 @@ export async function expandNode(nodeId, options = {}) {
 /**
  * Start the live event simulator.
  */
-export async function startStream(interval = 5) {
-  return apiFetch(`/api/stream/start?interval=${interval}`, { method: 'POST' });
+export async function startStream(interval = 5, options = {}) {
+  return apiFetch(`/api/stream/start?interval=${interval}`, { method: 'POST', ...options });
 }
 
 /**
