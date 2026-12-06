@@ -33,6 +33,7 @@ class Settings(BaseSettings):
     backend_port: int = 8000
     app_env: str = "development"
     log_level: str = "INFO"
+    cors_max_age: int = 3600
 
     # ── Frontend ───────────────────────────────
     frontend_url: str = "http://localhost:3000"
