@@ -28,6 +28,7 @@ class ConnectionManager:
         return len(self.active_connections) > 0
 
     def get_status(self) -> dict:
+        """Return a summary of the current WebSocket connection state."""
         return {"connected_clients": self.client_count}
 
     async def disconnect_all(self):
