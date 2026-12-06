@@ -120,6 +120,8 @@ export function getScoreColor(score) {
   return '#22c55e'; // green
 }
 
+export const RISK_LEVELS = ['low', 'medium', 'high', 'critical'];
+
 export function getScoreLabel(score) {
   if (score >= 80) return 'CRITICAL';
   if (score >= 60) return 'HIGH';
